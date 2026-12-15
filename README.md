@@ -56,6 +56,7 @@ The following links showcase innovative projects created by our community member
 
 - [awesome-pinescript](https://github.com/pAulseperformance/awesome-pinescript)
 - [oakscriptjs](https://github.com/deepentropy/oakscriptJS) - PineScript® v6 compatible technical analysis library for JavaScript/TypeScript.
+- [Sidechair Pine Editor](https://sidechair.trading/pine) - Browser editor for Pine Script® v6 that runs scripts on live charts, with no account needed to write and run.
 
 ### Charting library
 
