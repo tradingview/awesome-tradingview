@@ -56,6 +56,7 @@ The following links showcase innovative projects created by our community member
 
 - [awesome-pinescript](https://github.com/pAulseperformance/awesome-pinescript)
 - [oakscriptjs](https://github.com/deepentropy/oakscriptJS) - PineScript® v6 compatible technical analysis library for JavaScript/TypeScript.
+- [free-tradingview-indicators](https://github.com/FibAlgo/free-tradingview-indicators) - Open-source Pine Script® v6 indicators (Wyckoff, Fibonacci, risk/reward, previous day/week high-low), MPL-2.0.
 
 ### Charting library
 
