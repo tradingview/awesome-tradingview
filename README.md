@@ -79,3 +79,7 @@ The following links showcase innovative projects created by our community member
 
 - [lightweight-charts-react-wrapper](https://github.com/trash-and-fire/lightweight-charts-react-wrapper)
 - [python-lightweight-charts](https://github.com/gopalparashar421/lightweight-charts-python)
+
+#### Apps
+
+- [Strix](https://www.strixtrading.com) - Web charting and market analysis platform built on Lightweight Charts v5, with drawing tools, bar replay, linked multi-chart layouts and an AI agent that works on the live chart.
