@@ -54,6 +54,7 @@ The following links showcase innovative projects created by our community member
 
 ### Pine Script®
 
+- [alblanztrading-indicators](https://github.com/AlblanzA/alblanztrading-indicators) - Ten open-source Pine Script v6 indicators: sessions and killzones, fair value gaps, market structure, supply and demand zones, harmonic PRZ, correlation, seasonality and more.
 - [awesome-pinescript](https://github.com/pAulseperformance/awesome-pinescript)
 - [oakscriptjs](https://github.com/deepentropy/oakscriptJS) - PineScript® v6 compatible technical analysis library for JavaScript/TypeScript.
 
